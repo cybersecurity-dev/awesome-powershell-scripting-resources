@@ -90,6 +90,7 @@ flowchart TD
 
 ### Books
 
+- [PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) - Legitimate IP protection for PowerShell you own (contrasts with detection-focused research lists).
 ### Videos
 - [PowerShell Unit and Infrastructure Testing by Jaap Brasser, Justin Grote](https://youtu.be/q88Aq9suw2w?si=02Pk_xKM-U62h9fv)
 
